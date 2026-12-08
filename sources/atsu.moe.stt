@@ -1283,7 +1283,7 @@ var SourcePackage = (() => {
       Target.info = {
         id: "atsu.moe",
         name: "Atsumaru",
-        version: 0.5,
+        version: 0.6,
         website: BASE,
         rating: types_1.ContentRating.SUGGESTIVE,
         languages: ["en"],
@@ -1301,7 +1301,7 @@ var SourcePackage = (() => {
       var runtime = require_runtime();
       var sourceModule = require_atsu();
       var cls = runtime.resolveDefaultExport(sourceModule);
-      exports.SourceMetadata = { "id": "atsu.moe", "name": "Atsumaru", "version": 0.5, "website": "https://atsu.moe", "rating": 1, "languages": ["en"], "thumbnail": "https://atsu.moe/favicon/apple-touch-icon-180x180.png" };
+      exports.SourceMetadata = { "id": "atsu.moe", "name": "Atsumaru", "version": 0.6, "website": "https://atsu.moe", "rating": 1, "languages": ["en"], "thumbnail": "https://atsu.moe/favicon/apple-touch-icon-180x180.png" };
       exports.SourceConfiguration = null;
       exports.bootstrap = function bootstrap() {
         var args = null;
